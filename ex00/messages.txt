@@ -1,8 +1,6 @@
 MESSAGE 1
 - Tool used:ChatGPT	
-
 - Original prompt: write me an email for my boss, asking him to give me a clarification of how to deal with what is coming	
-
 - polite and general. It requests a meeting to discuss priorities, challenges, workload, responsibilities, and possible adjustments.
 
 - Improved prompt:
@@ -13,7 +11,6 @@ finally, ask him to provide with any information that might help (time, date, pl
 be clear. formal. don't show panic but you have to sound serious about the problem. don't make it too long. be direct.
 
 - Result: More direct and detailed. It asks for specific information, such as moving dates, employee duties, deadlines, suppliers, locations, and contacts.
-
 - What made the difference: Improved prompt is asking for specific information, and for direct planning. requiring serious to deal with the situation. 
 
 MESSAGE 2
@@ -28,8 +25,7 @@ MESSAGE 3
 - Tool used: ChatGPT
 - Original prompt: explain pensions
 - Result: Provides a detailed explanation of how pensions work, the three main types, a financial example, and why pensions are important. It also includes a practical example and follow-up questions.
-- Improved prompt:my 9-years old son has heard about pensions in his grandmother talking. 
-i need to explain it to him in shortest and simplest way i can. you don't have to give complicated information.
+- Improved prompt:my 9-years old son has heard about pensions in his grandmother talking.I need to explain it to him in shortest and simplest way i can. you don't have to give complicated information.
 - Result: Gives a much shorter and simpler explanation, focusing only on the basic meaning of a pension and why people need it.
 - What made the difference: the first is educational, second is simpler, shorter, directed for beginner to understand. that's because the scenario of child that is asking about pensions in the improved prompt. 
 
